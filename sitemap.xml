@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace vaakora.example with the live domain before launch. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://vaakora.example/</loc></url>
+  <url><loc>https://vaakora.example/pages/dubbing.html</loc></url>
+  <url><loc>https://vaakora.example/pages/localization.html</loc></url>
+  <url><loc>https://vaakora.example/pages/ugc-ai.html</loc></url>
+  <url><loc>https://vaakora.example/pages/microdrama.html</loc></url>
+  <url><loc>https://vaakora.example/pages/industries.html</loc></url>
+  <url><loc>https://vaakora.example/pages/samples.html</loc></url>
+  <url><loc>https://vaakora.example/pages/how-we-work.html</loc></url>
+  <url><loc>https://vaakora.example/pages/partners.html</loc></url>
+  <url><loc>https://vaakora.example/pages/faq.html</loc></url>
+  <url><loc>https://vaakora.example/pages/about.html</loc></url>
+  <url><loc>https://vaakora.example/pages/contact.html</loc></url>
+  <url><loc>https://vaakora.example/pages/supporting-services.html</loc></url>
+  <url><loc>https://vaakora.example/pages/privacy.html</loc></url>
+  <url><loc>https://vaakora.example/pages/terms.html</loc></url>
+</urlset>

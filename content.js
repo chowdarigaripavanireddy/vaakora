@@ -5,14 +5,14 @@ window.VAAKORA = {
   whatsappNumber: '', // Add country code + number, digits only, to enable WhatsApp.
   email: '[Email to confirm]', phone: '[Phone to confirm]',
   languages: [
-    {id:'en',name:'English',hello:'Hello',headline:'Your content, in every voice your audience trusts.',note:'The pause before the punchline lands the same.'},
-    {id:'hi',name:'हिन्दी',hello:'नमस्ते',headline:'आपकी कहानी, हर उस आवाज़ में जिस पर आपके दर्शक भरोसा करते हैं।',note:'पंचलाइन से पहले का ठहराव, वैसा ही रहता है।'},
-    {id:'te',name:'తెలుగు',hello:'నమస్కారం',headline:'మీ కథ, మీ ప్రేక్షకులు నమ్మే ప్రతి స్వరంలో.',note:'జోక్‌కి ముందు వచ్చే విరామం, అలాగే పనిచేస్తుంది.'},
-    {id:'ta',name:'தமிழ்',hello:'வணக்கம்',headline:'உங்கள் கதை, உங்கள் பார்வையாளர்கள் நம்பும் ஒவ்வொரு குரலிலும்.',note:'நகைச்சுவைக்கு முன் வரும் இடைவெளி, அதேபோல் அமைகிறது.'},
-    {id:'kn',name:'ಕನ್ನಡ',hello:'ನಮಸ್ಕಾರ',headline:'ನಿಮ್ಮ ಕಥೆ, ನಿಮ್ಮ ಪ್ರೇಕ್ಷಕರು ನಂಬುವ ಪ್ರತಿಯೊಂದು ಧ್ವನಿಯಲ್ಲಿ.',note:'ಹಾಸ್ಯದ ಮುನ್ನದ ವಿರಾಮವೂ ಹಾಗೆಯೇ ತಲುಪುತ್ತದೆ.'},
-    {id:'ml',name:'മലയാളം',hello:'നമസ്കാരം',headline:'നിങ്ങളുടെ കഥ, പ്രേക്ഷകർ വിശ്വസിക്കുന്ന ഓരോ ശബ്ദത്തിലും.',note:'തമാശയ്ക്ക് മുമ്പുള്ള ഇടവേള അതേപോലെ എത്തുന്നു.'},
-    {id:'bn',name:'বাংলা',hello:'নমস্কার',headline:'আপনার গল্প, আপনার দর্শকের ভরসার প্রতিটি কণ্ঠে।',note:'রসিকতার আগের বিরতিটাও একইভাবে পৌঁছায়।'},
-    {id:'mr',name:'मराठी',hello:'नमस्कार',headline:'तुमची गोष्ट, प्रेक्षकांना विश्वास वाटणाऱ्या प्रत्येक आवाजात.',note:'विनोदाआधीचा विरामही तसाच पोहोचतो.'}
+    {id:'en',name:'English',hello:'Hello',headline:'Your content, in every voice your audience trusts.',note:'The pause before the punchline can carry across every language.'},
+    {id:'hi',name:'Hindi',hello:'Namaste',headline:'Your story, told in a voice that feels familiar.',note:'The timing, warmth and meaning stay with the scene.'},
+    {id:'te',name:'Telugu',hello:'Namaskaram',headline:'Your story, in a voice your audience knows.',note:'The pause before the joke still lands naturally.'},
+    {id:'ta',name:'Tamil',hello:'Vanakkam',headline:'Your story, carried with care into a new language.',note:'The feeling matters as much as the words.'},
+    {id:'kn',name:'Kannada',hello:'Namaskara',headline:'A new voice can still feel like home.',note:'Keep the rhythm, warmth and character intact.'},
+    {id:'ml',name:'Malayalam',hello:'Namaskaram',headline:'Your story deserves a voice that feels its own.',note:'Careful adaptation keeps every moment close.'},
+    {id:'bn',name:'Bengali',hello:'Nomoshkar',headline:'Your story, ready to reach more people.',note:'Keep the tone and meaning alive as it travels.'},
+    {id:'mr',name:'Marathi',hello:'Namaskar',headline:'Bring your story to every audience with care.',note:'Let the voice carry the same intent and feeling.'}
   ],
   pillars:[
     {n:'01',title:'Dubbing',copy:'Keep the character in the voice. We adapt performance, timing and intent with human, AI-assisted or hybrid workflows.',href:'pages/dubbing.html',tag:'Voice · Performance · Mix'},
